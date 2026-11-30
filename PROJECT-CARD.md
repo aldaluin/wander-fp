@@ -1,6 +1,6 @@
-# Wander FP
+# Project card: Wander FP
 
-<!-- PROJECT CARD: keep at the top of README.md -->
+<!-- PROJECT CARD -->
 | | |
 |---|---|
 | **Project** | Wander (first-person exploration, part 1 of 4) |
