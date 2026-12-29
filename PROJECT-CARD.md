@@ -9,4 +9,4 @@
 | **Local** | _fill in_ |
 | **Docs** | ~/Documents/GDD-WanderFirstPerson |
 | **Files** | none |
-| **Deployed** | https://goldraven.org/wander/ |
+| **Deployed** | https://goldraven.net/wander/ |
